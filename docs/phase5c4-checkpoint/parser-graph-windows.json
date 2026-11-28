@@ -1,0 +1,102 @@
+[
+  {
+    "forceActual": false,
+    "hidden": false,
+    "invalid": [],
+    "consumers": [
+      {
+        "from": "node_modules/postcss-nested",
+        "to": "node_modules/postcss-selector-parser",
+        "rawSpec": "^6.1.1",
+        "spec": "6.1.5",
+        "version": "6.1.5",
+        "error": null,
+        "overrideKey": "postcss-selector-parser@^6.0.0"
+      },
+      {
+        "from": "node_modules/tailwindcss",
+        "to": "node_modules/postcss-selector-parser",
+        "rawSpec": "^6.1.2",
+        "spec": "6.1.5",
+        "version": "6.1.5",
+        "error": null,
+        "overrideKey": "postcss-selector-parser@^6.0.0"
+      },
+      {
+        "from": "node_modules/@tailwindcss/typography",
+        "to": "node_modules/postcss-selector-parser",
+        "rawSpec": "6.0.10",
+        "spec": "6.1.5",
+        "version": "6.1.5",
+        "error": null,
+        "overrideKey": "postcss-selector-parser@^6.0.0"
+      }
+    ],
+    "parsers": [
+      {
+        "location": "node_modules/postcss-selector-parser",
+        "version": "6.1.5"
+      }
+    ],
+    "extraneous": [
+      {
+        "location": "node_modules/@emnapi/runtime",
+        "version": "1.11.3"
+      },
+      {
+        "location": "node_modules/@img/sharp-wasm32",
+        "version": "0.35.5"
+      }
+    ]
+  },
+  {
+    "forceActual": true,
+    "hidden": false,
+    "invalid": [],
+    "consumers": [
+      {
+        "from": "node_modules/postcss-nested",
+        "to": "node_modules/postcss-selector-parser",
+        "rawSpec": "^6.1.1",
+        "spec": "6.1.5",
+        "version": "6.1.5",
+        "error": null,
+        "overrideKey": "postcss-selector-parser@^6.0.0"
+      },
+      {
+        "from": "node_modules/tailwindcss",
+        "to": "node_modules/postcss-selector-parser",
+        "rawSpec": "^6.1.2",
+        "spec": "6.1.5",
+        "version": "6.1.5",
+        "error": null,
+        "overrideKey": "postcss-selector-parser@^6.0.0"
+      },
+      {
+        "from": "node_modules/@tailwindcss/typography",
+        "to": "node_modules/postcss-selector-parser",
+        "rawSpec": "6.0.10",
+        "spec": "6.1.5",
+        "version": "6.1.5",
+        "error": null,
+        "overrideKey": "postcss-selector-parser@^6.0.0"
+      }
+    ],
+    "parsers": [
+      {
+        "location": "node_modules/postcss-selector-parser",
+        "version": "6.1.5"
+      }
+    ],
+    "extraneous": [
+      {
+        "location": "node_modules/@emnapi/runtime",
+        "version": "1.11.3"
+      },
+      {
+        "location": "node_modules/@img/sharp-wasm32",
+        "version": "0.35.5"
+      }
+    ]
+  }
+]

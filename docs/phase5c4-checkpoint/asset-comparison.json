@@ -1,0 +1,58 @@
+[
+  {
+    "platform": "windows",
+    "dir": "dist",
+    "before": 50,
+    "after": 50,
+    "differences": []
+  },
+  {
+    "platform": "windows",
+    "dir": "dist-ssr/candidate/repo/site",
+    "before": 46,
+    "after": 46,
+    "differences": []
+  },
+  {
+    "platform": "windows",
+    "dir": "dist-ssr/candidate/root/site",
+    "before": 46,
+    "after": 46,
+    "differences": []
+  },
+  {
+    "platform": "windows",
+    "dir": "dist-ssr/candidate/custom/site",
+    "before": 46,
+    "after": 46,
+    "differences": []
+  },
+  {
+    "platform": "linux",
+    "dir": "dist",
+    "before": 50,
+    "after": 50,
+    "differences": []
+  },
+  {
+    "platform": "linux",
+    "dir": "dist-ssr/candidate/repo/site",
+    "before": 46,
+    "after": 46,
+    "differences": []
+  },
+  {
+    "platform": "linux",
+    "dir": "dist-ssr/candidate/root/site",
+    "before": 46,
+    "after": 46,
+    "differences": []
+  },
+  {
+    "platform": "linux",
+    "dir": "dist-ssr/candidate/custom/site",
+    "before": 46,
+    "after": 46,
+    "differences": []
+  }
+]

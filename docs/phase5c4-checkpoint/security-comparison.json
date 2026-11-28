@@ -1,0 +1,76 @@
+{
+  "before": [
+    "GHSA-2883-xcg3-v3hh",
+    "GHSA-337j-9hxr-rhxg",
+    "GHSA-3jxr-9vmj-r5cp",
+    "GHSA-52cp-r559-cp3m",
+    "GHSA-5p4m-2wfm-xmqj",
+    "GHSA-6j4f-fj2g-mc7p",
+    "GHSA-6jcc-5g8w-32mx",
+    "GHSA-73wf-gq98-2v4g",
+    "GHSA-c83g-rgw3-j3cx",
+    "GHSA-h67p-54hq-rp68",
+    "GHSA-mh99-v99m-4gvg",
+    "GHSA-mrhx-c7xc-m3w5",
+    "GHSA-p498-v437-472g",
+    "GHSA-q2hr-2g5m-vwhr",
+    "GHSA-qhr7-859c-m2p7",
+    "GHSA-rgw5-rvv9-x895",
+    "GHSA-rj75-hqrm-r3gf",
+    "GHSA-w5vr-8v7q-w6rv",
+    "GHSA-w9m9-85wc-3x92",
+    "GHSA-wrjc-x8rr-h8h6"
+  ],
+  "after": [
+    "GHSA-2883-xcg3-v3hh",
+    "GHSA-337j-9hxr-rhxg",
+    "GHSA-3jxr-9vmj-r5cp",
+    "GHSA-52cp-r559-cp3m",
+    "GHSA-5p4m-2wfm-xmqj",
+    "GHSA-6j4f-fj2g-mc7p",
+    "GHSA-6jcc-5g8w-32mx",
+    "GHSA-73wf-gq98-2v4g",
+    "GHSA-c83g-rgw3-j3cx",
+    "GHSA-h67p-54hq-rp68",
+    "GHSA-mh99-v99m-4gvg",
+    "GHSA-mrhx-c7xc-m3w5",
+    "GHSA-p498-v437-472g",
+    "GHSA-q2hr-2g5m-vwhr",
+    "GHSA-qhr7-859c-m2p7",
+    "GHSA-rgw5-rvv9-x895",
+    "GHSA-w5vr-8v7q-w6rv",
+    "GHSA-wrjc-x8rr-h8h6"
+  ],
+  "removed": [
+    "GHSA-rj75-hqrm-r3gf",
+    "GHSA-w9m9-85wc-3x92"
+  ],
+  "added": [],
+  "beforePackages": {
+    "info": 0,
+    "low": 0,
+    "moderate": 6,
+    "high": 4,
+    "critical": 0,
+    "total": 10
+  },
+  "afterPackages": {
+    "info": 0,
+    "low": 0,
+    "moderate": 5,
+    "high": 4,
+    "critical": 0,
+    "total": 9
+  },
+  "affected": [
+    "@humanfs/node",
+    "baseline-browser-mapping",
+    "brace-expansion",
+    "browserslist",
+    "i18next",
+    "js-yaml",
+    "react-router",
+    "react-router-dom",
+    "zod"
+  ]
+}

@@ -2,7 +2,126 @@
 
 **PRODUCTION RELEASE STATUS: BLOCKED. Development checkpoint only.**
 
-Updated: 26 November 2026, Asia/Riyadh. Phase 5C.4-A alias correction after the G1–G4.1 device-transfer checkpoint.
+Updated: 28 November 2026, Asia/Riyadh. Phase 5C.4-D parser remediation applied locally after Windows/Linux validation.
+
+Phase **5C.4-D** applies the narrowly scoped parser correction. See
+[the alternatives, exact lock diff, security comparison and validation](PHASE-5C4-D.md).
+The old Typography-parent override is replaced by the explicit version-qualified
+rule `postcss-selector-parser@^6.0.0: 6.1.5`. All three known consumers now share
+the existing patched root **6.1.5**; both vulnerable 6.1.2 copies are gone.
+Typography **0.5.19**, Tailwind **3.4.19**, postcss-nested **6.2.0** and all
+other package versions remain unchanged. The npm-generated lock removes two
+parser records and updates the root parser's shared dependency classification.
+No application, content, CSS, font, workflow or original test source changes.
+
+Node **22.23.5/npm 10.9.9** clean installs and all three TS checks, lint
+(0 errors/8 existing warnings), **59 Node tests per platform**, CSR/SSG builds
+and HTML guards pass on Windows and Debian 12 x64/glibc. All **188 JS/CSS/WOFF2
+entries per platform** match C exactly. Typography and RTL/LTR/motion utility
+fixtures are byte-identical. **64 visual pairs**, 64 current-font probes, 40
+course-layout cases, 76 wider interactions and **200 mocked Contact cases across
+both platforms** pass. Linux's complete C diagnostic alias matrix passes
+**1,080 cases** on the completed run; its first D attempt reached the runner
+deadline and is retained as a failed/timeout attempt. This does not fix or
+reclassify the original alias harness. The C reduced-motion timing observation
+and absolute LCP readiness remain separate.
+
+Full/targeted trees and `npm explain` pass in the candidate and final development
+installation. Normal and forced-filesystem graph loads now agree on the
+explicit parser requirements and have **zero invalid required edges**. The two
+optional WASM extraneous diagnostics and Linux libc metadata findings remain
+unresolved. Fresh audits remove **GHSA-rj75-hqrm-r3gf** and
+**GHSA-w9m9-85wc-3x92 globally**, leaving **18 IDs across nine affected package
+names (4 high / 5 moderate)** with no added IDs. This is scoped parser
+remediation, not acceptance of residual security risks.
+
+D changed only `package.json`, `package-lock.json`, this handover and the new
+D report. The separately authorized B/C/D GitHub checkpoint preserves those
+changes, the B/C reports, compact evidence and portable diagnostic helpers.
+See [checkpoint contents, reproduction and Phase E entry points](phase5c4-checkpoint/README.md).
+Its parent is `ff6e05783f9f634f8ce612e2f16f81af95f633dd`, the Phase A checkpoint.
+The checkpoint commit containing this handover identifies the new SHA without
+a self-referential hash; verify it against `origin/fix/seo-language-consistency`.
+Historical no-commit statements in B/C/D describe those phases, before the
+separate checkpoint authorization. `tatus` remains local and unstaged.
+Main and the production workflow are untouched. No merge or deployment is authorized.
+**Production remains BLOCKED.**
+
+The following phase summaries preserve their historical results; D's current
+dependency and security position is the one stated above.
+
+Phase **5C.4-C** executes the unchanged checkpoint on **actual Debian 12 Linux
+x64 / glibc 2.36**, in a disposable Docker container, with **Node 22.23.5 /
+npm 10.9.9**. Docker Desktop was initially stopped and was successfully started;
+Linux availability is no longer an untested assumption on this computer.
+See [the environment, results, evidence and limits](PHASE-5C4-C.md).
+Two independent strict clean installs pass, with unchanged manifest/lock hashes.
+All three TypeScript scripts, lint (0 errors/8 existing warnings), **59 Node
+tests**, CSR and repo/root/custom SSG builds, and the mocked Contact fixture
+build pass. All **251 CSR/candidate/fixture HTML files** are UTF-8/NUL clean;
+each SSG base has 52 indexable plus four auxiliary documents and 52 sitemap
+URLs. The **188 JS/CSS/WOFF2 output entries** across CSR and three SSG builds
+are byte-identical to fresh Windows builds of the same source/runtime versions.
+
+This clears the executed Linux glibc install/build/native checks, **not the
+dependency-consistency/security or release gates**. The forced-filesystem
+Arborist graph reproduces B's invalid Tailwind parser edge on Linux, while the
+fresh hidden-lock path passes. Both extraneous WASM descendants recur. Both
+glibc and musl sharp/libvips variants install on glibc because their locked
+libc metadata is missing; actual loaded objects are the correct glibc binaries
+and PNG/WebP/AVIF, SWC and esbuild smoke checks pass. Musl execution and other
+architectures remain untested. Fresh installed/lock audits retain exactly
+**20 advisory IDs across ten package names (4 high / 6 moderate)**, with no
+new IDs or risk acceptance. No dependencies, overrides, production workflow
+or main files change. Linux Chromium passes **200 mocked Contact cases**, 38
+wider interactions and 20 course-layout cases. The original alias harness
+aborts on an asynchronous empty-404 navigation; a disposable derivative using
+a separate page for that negative control passes all **1,080 cases**. This is
+not an unmodified-harness pass. An extra 32-case font probe verifies the actual
+custom fonts but fails four immediate reduced-motion home visibility checks;
+timed Linux and Windows controls show the same existing delayed entrance,
+followed by visible headings. Neither observation is silently repaired or
+accepted. See C for the original failures, timings and coverage limits.
+The mocked CSR control adds 27 integrity-clean documents, for **278 clean
+generated HTML files** across all normal and mock outputs scanned in C.
+The test container is stopped with evidence retained; Docker Desktop remains
+available. The Phase 5C.4-B report, `tatus`, ignored-file inventory and tracked
+main files are preserved. Only this handover and the new C report change in C.
+**Production remains BLOCKED.**
+
+Phase **5C.4-B** is a completed dependency investigation, **not an applied
+dependency correction**. See [the findings, disposable experiments and Linux
+validation plan](PHASE-5C4-B.md). The correct local development root is
+`G:\ME-Website\ME-2026-Main\ME-2026-Main`, branch
+`fix/seo-language-consistency`, HEAD
+`ff6e05783f9f634f8ce612e2f16f81af95f633dd`. The independent outer checkout
+remains on main. Existing untracked `tatus` was preserved: tracked files were
+clean before this phase, but the complete working tree was not clean.
+
+The machine defaults to Node 24.14.0/npm 11.9.0. The existing portable Node
+**22.23.5/npm 10.9.9** was used for two independent successful strict clean
+installs in disposable copies, with unchanged manifest/lock hashes. Fresh
+normal npm 10 tree commands exit 0 but still list the two extraneous WASM
+packages. Forcing Arborist to read the filesystem reproduces the invalid
+Tailwind parser edge even in both clean installations: Typography's scoped
+override context propagates through its Tailwind peer edge. The older local
+installation has an unusable hidden lock and therefore exposes this path in
+ordinary `npm ls`. **A fresh install does not close the graph-consistency gate.**
+Both optional WASM descendants also recur after clean installs, so they are
+not established as accidental manual additions. Neither package is added as
+a direct dependency or removed from the development installation.
+
+At the end of B, both vulnerable 6.1.2 paths and all 16 missing Linux `libc`
+fields remained unchanged. Its disposable resolver experiments yield
+only a partial parser correction; no complete minimal patch is accepted.
+Windows native sharp/SWC/esbuild smoke checks pass. At the end of B, real Linux
+execution remained unverified: Docker's Linux daemon was unavailable and WSL's
+inventory listed only docker-desktop. C subsequently starts Docker and executes
+the Linux checks described above. No production workflow was used as a test
+runner. This phase creates only documentation as project-file changes; its
+report also discloses one accidental rewrite of an ignored diagnostic CSS
+fixture matching the published G4.1 baseline. No dependency repair, commit,
+push, release approval or deployment is authorized by these findings.
 
 Phase **5C.4-A** adds SSG-only literal `index.html` alias normalization before
 hydration and history traversal. See [the implementation, validation and hosting
@@ -17,18 +136,20 @@ history cases, 38 wider interactions, 20 course-layout cases, 12 browser-locale
 checks and 32 visual pairs pass**. All three TS checks/lint/CSR and documented
 SSG build commands pass. The candidate/fixture's **224 HTML files are UTF-8/NUL
 clean**; CSS/fonts, metadata and sitemap remain unchanged. The independent
-`npm ls --all` check currently reports two extraneous optional packages and a
-Tailwind parser override diagnostic. The unchanged historical POC has ten NUL
+`npm ls --all` check at that checkpoint reported two extraneous optional packages
+and a Tailwind parser override diagnostic. The unchanged historical POC has ten NUL
 bytes in two HTML files despite its build exit 0; it is not the candidate and
 must not be published. Both findings are detailed in the current phase report.
 
 - Repository: https://github.com/M-Elmaghawry/ME-2026-Main
 - Development branch: `fix/seo-language-consistency`
 - Current checkpoint: the development commit containing this handover, with message
-  `fix(ssg): normalize static index.html aliases before hydration`.
+  `checkpoint: preserve Linux validation and parser remediation`.
   After cloning, record its full SHA with `git rev-parse HEAD` and verify it matches
   `origin/fix/seo-language-consistency`. The final checkpoint report supplies the SHA.
 - Phase 5C.4-A starting/device-transfer checkpoint:
+  parser-remediation parent **`ff6e05783f9f634f8ce612e2f16f81af95f633dd`**;
+  the earlier transfer checkpoint is
   **`fd068038648373ac720883ab7084f90b09f9b8af`**, with message
   `checkpoint: preserve G1-G4.1 remediation for device transfer`.
 - Previous checkpoint SHA: **`c2599aedf203a51f29382ae17370e5f23cc902c3`**. That implementation snapshot uses
@@ -163,48 +284,69 @@ Linux selection implications remain unverified. G4.1 is recommended only for
 scoped local review. LCP and all other release gates remain open.
 The existing `build`/`build:gh-pages` commands and active Pages workflow still
 produce the existing CSR site. No SSG deployment switch has been activated.
+The later D phase supersedes G4.1's remaining-parser status: all three consumers
+now share 6.1.5 under the explicit 6.x policy and both global parser advisory
+IDs clear. The G4/G4.1 reports remain historical; no earlier result is rewritten.
 
 ## Known blockers — unresolved
 
-1. **Node 22/Linux compatibility is not verified.** Windows Node **22.23.5** /
-   npm **10.9.9** passed Phase E; older local phases used Node 24.19.0/npm 11.17.0.
-   Docker/Podman and installed WSL were unavailable. Locked jsdom requires at
-   least Node **22.22.2** within Node 22. Windows success is not Linux validation.
-   G4.1's npm-generated optional Linux libc metadata normalization also requires
-   review in that clean Linux/native-dependency verification; no risk acceptance.
+1. **Optional platform-selection decisions and target coverage remain open.**
+   Phase 5C.4-C verifies actual Debian 12 x64/glibc execution with Node
+   **22.23.5 / npm 10.9.9**, two clean installs, native smoke checks and the
+   technical gates above. This supersedes the earlier lack of Linux execution
+   evidence; Windows-only success is not being reused as a Linux result.
+   Locked jsdom needs at least Node **22.22.2** within Node 22. Both libc variants
+   of sharp/libvips install on glibc, while the glibc runtime loads correctly.
+   D clears B/C's parser override/graph inconsistency on Windows and Linux.
+   G4.1's 16 omitted libc fields and unnecessary opposite-libc installation
+   still require review or explicit disposition. No optional-platform risk is
+   automatically accepted; musl and other architectures remain untested.
 2. **Live hosting alias policy still needs verification.** Phase 5C.4-A fixes
    literal `index.html` routing/hydration locally for generated Arabic/English
    pages on repository, root and custom bases. It uses `history.replaceState`,
    not an HTTP 301 redirect. Live Pages responses and any separately desired
    host/edge redirect remain unverified; see [the current alias report](PHASE-5C4-A.md).
-3. **Dependency security findings remain unresolved after G4.1:** 10 affected package
-   names and **20 unique advisories**; package severity totals are 4 high and
-   6 moderate. Four affected names ship browser code; six are tooling.
-   G1 removed two targeted IDs, G2 removed 16 and G3 removes two more; no new IDs appear.
-   G4.1 clears Typography's direct parser path but removes no global IDs because
-   Tailwind/postcss-nested's separate 6.1.2 copies remain affected.
+3. **Dependency security findings remain unresolved after D:** nine affected package
+   names and **18 unique advisories**; package severity totals are 4 high and
+   5 moderate. Four affected names ship browser code; five are tooling.
+   G1 removed two targeted IDs, G2 removed 16, G3 removed two, and D removes the
+   two global parser IDs. No new IDs appear in D. G4.1's earlier Typography-only
+   path fix is preserved; D also clears Tailwind/postcss-nested's vulnerable
+   6.1.2 paths. The remaining nine package findings are not remediated by D.
    No exploit was demonstrated in E/F, but
    material conditional exposures and unaccepted residual risks remain. No finding
    is resolved merely by its classification.
-4. **Remaining parser paths, residual tooling cleanup and Router security decisions are outstanding.**
-   G4.1 clears the manifest conflict and the Typography parser path only. The
-   separate Tailwind/postcss-nested 6.1.2 copies still need reviewed compatible
-   updates; they were intentionally not changed by the scoped retry.
+4. **Residual tooling cleanup and browser-library security decisions are outstanding.**
+   D completes the parser scope with one shared 6.1.5, consistent requirements
+   in both graph loaders, and matching application/fixture CSS. Review the 6.x
+   override when adding consumers or changing parents/npm; this is an explicit
+   pin, not an automatically accepted future-upgrade policy.
    G1.1 clears the local number-formatting hydration gate, with full interrupted
    browser coverage now passing; this does not remove remaining router
-   navigation/error-deserialization advisory ranges. Other proposed versions and
-   the scoped override remain a plan, not installed/tested changes.
+   navigation/error-deserialization advisory ranges. Separate browser-library
+   migrations and other proposed tooling versions remain unapplied plans.
    G3's family/glob subtree is updated, but the separate ESLint -> minimatch 3 ->
    brace-expansion 1.1.13 path and humanfs/YAML/Browserslist/target-data findings
    remain. These were outside the TS-family-only scope and need separate review.
+   Keep both-loader and JSON-diagnostic checks for later changes. D supersedes
+   B's partial experimental lock; do not promote that historical partial file.
+   The two extraneous optional-package diagnostics remain even with exit 0.
 5. **Final GitHub Pages hosting verification and SSG cutover are outstanding.**
    The production workflow still builds CSR. Actual SSG hosting, provider setup,
-   Linux browser behavior and separate release approval remain unverified.
+   actual hosted browser behavior and separate release approval remain unverified.
 6. **Absolute target-environment performance readiness needs verification.**
    G2's paired local sample confirms unchanged bytes/fonts and no material
    regression, but English Training baseline/G2 median LCPs on this computer
    exceed the prior 2,500ms target. Do not carry forward the older device's
    absolute budget result as a new-machine or production certification.
+7. **Browser harness portability and reduced-motion home timing need review.**
+   C's original Linux alias matrix aborts in an expected-empty-404 sequence;
+   the complete disposable page-isolation variant passes, but the permanent
+   harness is unchanged. A separate immediate-visibility probe finds a brief
+   initially transparent home H1 under reduced motion on both Linux and
+   Windows, followed by visible content. This is not a permanent-hidden-content
+   finding or a demonstrated Linux asset regression; desired timing semantics
+   and a permanent harness correction require separate scope and review.
 
 The earlier English font overfetch is addressed by the local Phase 5C.3-C
 changes: paired English Training mobile transfers fell from 569,380 to 371,560
@@ -228,6 +370,9 @@ than introducing persistent private draft storage.
 
 ## Durable documentation and evidence
 
+- [Phase 5C.4-D parser policy, remediation and cross-platform regression](PHASE-5C4-D.md)
+- [Phase 5C.4-C actual Linux/Node 22 validation](PHASE-5C4-C.md)
+- [Phase 5C.4-B dependency tree consistency and cross-platform readiness](PHASE-5C4-B.md)
 - [Phase 5C.4-A static route aliases, history and hydration](PHASE-5C4-A.md)
 - [Phase 5C.3-F security triage](PHASE-5C3-F.md),
   [full classification](phase5c3-f/FULL-CLASSIFICATION.md),
@@ -497,15 +642,22 @@ Inter, approved content/design and automatic motion when evaluating font hints.
    Review [G3's completed TS-family checks and remaining paths](PHASE-5C3-G3.md).
    Review [G4's historical stop](PHASE-5C3-G4.md) and
    [G4.1's successful scoped correction and remaining paths](PHASE-5C3-G4-1.md).
-   The invalid candidate is gone; separately scope compatible updates for the
-   two remaining parser copies and review the optional Linux metadata.
+   Review [D's completed parser remediation and explicit 6.x policy](PHASE-5C4-D.md).
+   The old 6.1.2 copies are gone; review the remaining optional Linux metadata.
    Unrelated remaining tooling leaves still require their own authorization.
    The [staged plan](phase5c3-f/REMEDIATION-PLAN.md)
    preserves separate i18next/Zod/resolver/router-major decisions.
-3. Separately validate Linux/Node 22, including platform font behavior and native
-   dependencies. Do not dispatch the production workflow as a disposable test runner.
+3. Review [D's applied correction and cross-platform results](PHASE-5C4-D.md),
+   retaining [C's platform/coverage limits](PHASE-5C4-C.md) and
+   [B's diagnostic history](PHASE-5C4-B.md). Separately scope the remaining
+   tooling/browser security decisions and libc/installer disposition; do not
+   copy B's partial lock or broaden D's parser policy without review.
+   Repeat applicable Windows/Linux gates for future corrections. Do not
+   dispatch the production workflow as a disposable test runner.
 4. Review Phase 5C.4-A's completed local alias correction; separately verify the
    actual host response policy during the authorized hosting/readiness gate.
+   Separately authorize the original alias-harness portability correction and
+   the reduced-motion home timing assessment preserved in C/D.
 5. Complete security remediation or explicit condition-based residual acceptance;
    then final Pages hosting/readiness verification and separate release approval.
 
@@ -517,7 +669,7 @@ instructions in the audit are plans only and require separate approval.
 
 ## Checkpoint deployment boundary
 
-On 25 November 2026, a read-only GitHub API check found one active workflow,
+On 28 November 2026, a read-only GitHub API check found one active workflow,
 `.github/workflows/deploy.yml`. Its push trigger selects **main only**. Although
 manual dispatch is present, the `github-pages` environment has one selected branch
 policy: **main**, with custom branch policies enabled. The development branch is

@@ -1,0 +1,120 @@
+{
+  "provenance": "Recorded Phase D results; checkpoint packaging does not rerun historical browser/build suites.",
+  "previousCheckpoint": "ff6e05783f9f634f8ce612e2f16f81af95f633dd",
+  "runtime": {
+    "node": "22.23.5",
+    "npm": "10.9.9",
+    "linux": "Debian 12 x64, glibc 2.36"
+  },
+  "policy": {
+    "postcss-selector-parser@^6.0.0": "6.1.5"
+  },
+  "dependencyHashes": {
+    "manifest": "b787617150d93dbc647ad8a4e5c0dd712322ba7dc3fa4b9f769759a8815e2c7a",
+    "lock": "23c59bbc599f97d8263d02c93482dc1ae442396047ee96c4456563f13fd80c64"
+  },
+  "nodeTestsPerPlatform": 59,
+  "typescriptScriptsPerPlatform": 3,
+  "lint": {
+    "errors": 0,
+    "existingWarnings": 8
+  },
+  "windows": {
+    "html": {
+      "files": 251,
+      "failures": []
+    },
+    "visual": {
+      "cases": 32,
+      "failures": [],
+      "maxPixel": 0.0008375,
+      "maxGeometry": 0
+    },
+    "contacts": [
+      {
+        "mode": "ssg",
+        "aliases": false,
+        "cases": 40,
+        "failures": [],
+        "hydrationChecks": 152,
+        "emailRequests": 0
+      },
+      {
+        "mode": "ssg",
+        "aliases": true,
+        "cases": 40,
+        "failures": [],
+        "hydrationChecks": 152,
+        "emailRequests": 0
+      }
+    ],
+    "fonts": [],
+    "technical": []
+  },
+  "linux": {
+    "contacts": [
+      {
+        "mode": "ssg",
+        "aliases": false,
+        "base": "/ME-2026-Main/",
+        "cases": 40,
+        "failures": [],
+        "hydrationChecks": 152,
+        "emailRequests": 0
+      },
+      {
+        "mode": "ssg",
+        "aliases": true,
+        "base": "/ME-2026-Main/",
+        "cases": 40,
+        "failures": [],
+        "hydrationChecks": 152,
+        "emailRequests": 0
+      },
+      {
+        "mode": "csr",
+        "aliases": false,
+        "base": "/",
+        "cases": 40,
+        "failures": [],
+        "hydrationChecks": 0,
+        "emailRequests": 0
+      }
+    ],
+    "visual": {
+      "cases": 32,
+      "failures": [],
+      "maxPixelDifference": 0.002889172438935472,
+      "worstKey": "mobile-reduce-ar-home",
+      "maxGeometry": 0
+    },
+    "html": {
+      "files": 278,
+      "failures": []
+    },
+    "fonts": {
+      "cases": 32,
+      "failures": []
+    },
+    "alias": {
+      "cases": 1080,
+      "failures": [],
+      "durationMs": 277878,
+      "orchestrationDeadlineMs": 1200000,
+      "priorAttempt": {
+        "completedCases": 1076,
+        "deadlineMs": 600000,
+        "outcome": "timeout, not pass"
+      }
+    }
+  },
+  "openFindings": [
+    "18 residual advisory IDs, no risk acceptance",
+    "Original versus diagnostic alias harness portability; Phase E candidate scope only",
+    "Reduced-motion home entrance timing on Windows and Linux",
+    "Absolute target-environment LCP/readiness",
+    "Optional WASM orphans and omitted Linux libc metadata",
+    "Live hosting/SSG cutover, provider authorization and production approval"
+  ],
+  "production": "BLOCKED"
+}
