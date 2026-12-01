@@ -2,7 +2,69 @@
 
 **PRODUCTION RELEASE STATUS: BLOCKED. Development checkpoint only.**
 
-Updated: 1 December 2026, Asia/Riyadh. Phase 5C.4-E functional and reduced-motion corrections validated locally.
+Updated: 2 December 2026, Asia/Riyadh. Phase 5C.5-A read-only security assessment complete; no dependency or source remediation applied.
+
+Phase **5C.5-A** records the fresh security baseline and proposed remediation
+matrix in [the security audit](PHASE-5C5-A-SECURITY-AUDIT.md). Its assessment
+baseline is `fix/seo-language-consistency`, HEAD
+`1f88f0f55db6432a56c4e39ab361364bd3da228f`. Only the new audit report and this
+handover change in A. The separately authorized documentation checkpoint
+containing these two files has message
+`checkpoint: preserve Phase 5C.5-A security audit`; record its full SHA from
+Git history and verify it against `origin/fix/seo-language-consistency`.
+Historical no-commit/no-push statements describe the read-only assessment
+before this checkpoint request. No source/dependency remediation, merge,
+deployment or risk acceptance is authorized. Raw disposable experiments remain
+local temporary evidence and must be regenerated on another computer.
+
+The recorded **18-ID baseline is superseded by 21 current IDs** across ten
+package names: npm aggregate **1 critical / 5 high / 4 moderate**. The initial
+fresh response had 19; two Router advisory database entries published during
+the review appear in later candidate responses and are confirmed by refreshing
+the unchanged development checkout. The additions are **GHSA-ghv9-86vm-4v8m**
+(Windows cross-spawn batch argument injection), **GHSA-7m2v-44vx-v55w**
+(data-mode tab redirect) and **GHSA-x8j4-g9rr-8j87** (route-matching ReDoS).
+None of the original 18 disappears. Omit-dev now reports **six IDs / four
+runtime package names**. Prior G1/G2/G3/D removals remain absent.
+
+The new matching finding affects **declarative routing too**. Bounded installed
+API tests show the problematic catch-all matching behavior; a same-origin
+4 KB CSR restoration path reaches actual routing. The offline SSG build uses
+finite routes, and the shared-404 initial render has a shortcut, but normal
+client/history matching still requires treatment. Live-host URL limits are
+unverified. The audit classifies this as a **release blocker pending a reviewed
+fix or validated containment**, without claiming a demonstrated production
+outage. No patched 6.x release is advertised. The current security floor is
+**Router 7.18.3**, not 7.18.0; a coherent 7.18.7 migration requires explicit
+server-import/future-flag review and full application regression. Unused
+data-router error/redirect paths remain distinct low-relevance findings;
+translation/form residuals have specific conditional boundaries, not acceptance.
+
+Three independent **disposable Windows** candidates pass strict clean installs,
+normal/forced graph checks, all three TS checks, lint with identical 212-file
+coverage/diagnostics (0 errors/8 existing warnings), **59 Node tests each**,
+CSR and repo/root/custom/mock SSG builds, integrity, and relevant browser gates.
+They propose: (A1) **cross-spawn 7.1.0**, one lock record; (A2) **humanfs 0.16.8,
+brace 1.1.21, JS-YAML 4.3.2** plus required core/types helpers, five records;
+(A3) **Browserslist 4.28.7 / mapping 2.11.0** plus three required target-data
+floors, five records. Final manifests and D's parser override are unchanged.
+Fresh candidate audits retain **20 / 10 / 18 IDs**, with only intended removals
+and no new IDs against the refreshed baseline. **234 / 234 / 284 emitted assets**
+match E exactly; A3 has 32 pixel/geometry-identical visual pairs and 120 mocked
+Contact cases with zero email requests. These locks are not promoted, not
+tested cumulatively, and not newly Linux-certified. Their union would leave
+six runtime IDs; the actual development checkout still has all 21 findings.
+
+Next: review the matrix and B0 Router containment/migration decision, then
+authorize narrow B1/B2/B3 implementation batches with cumulative and Debian
+validation. No automatic risk acceptance is granted. Target-device LCP,
+optional WASM/libc findings, live Pages SSG behavior, hosting/provider
+authorization, historical PoC restrictions and separate production approval
+remain unresolved. Main, the workflow, prior reports and local `tatus` are
+preserved. **Production remains BLOCKED.**
+
+The E and earlier summaries below retain their historical validation results;
+their 18-ID audit counts are not the current security baseline.
 
 Phase **5C.4-E** closes the original alias-page lifecycle finding and the
 homepage reduced-motion visibility gap. See [the investigation, exact changes,
