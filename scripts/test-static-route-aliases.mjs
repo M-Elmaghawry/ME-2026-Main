@@ -81,8 +81,13 @@ try {
               if (alias) {
                 const response = await ctx.request.get(site.origin + requested); assert.equal(response.status(), 404);
                 let browserError;
-                try { await page.goto(site.origin + requested); } catch (error) { browserError = error.message; assert.match(browserError, /ERR_HTTP_RESPONSE_CODE_FAILURE/); }
-                assert.equal(await page.locator('#root').count(), 0);
+                // Chromium can commit its error document after goto rejects.
+                // Keep that navigation off the page used by the next route test.
+                const missingPage = await ctx.newPage();
+                try {
+                  try { await missingPage.goto(site.origin + requested); } catch (error) { browserError = error.message; assert.match(browserError, /ERR_HTTP_RESPONSE_CODE_FAILURE/); }
+                  assert.equal(await missingPage.locator('#root').count(), 0);
+                } finally { await missingPage.close(); }
                 return { requested, status: 404, sharedDocument: false, browserError };
               }
               const response = await page.goto(site.origin + requested);

@@ -2,7 +2,58 @@
 
 **PRODUCTION RELEASE STATUS: BLOCKED. Development checkpoint only.**
 
-Updated: 28 November 2026, Asia/Riyadh. Phase 5C.4-D parser remediation applied locally after Windows/Linux validation.
+Updated: 1 December 2026, Asia/Riyadh. Phase 5C.4-E functional and reduced-motion corrections validated locally.
+
+Phase **5C.4-E** closes the original alias-page lifecycle finding and the
+homepage reduced-motion visibility gap. See [the investigation, exact changes,
+cross-platform results and retained failed attempts](PHASE-5C4-E.md).
+Phase E's validation baseline is `fix/seo-language-consistency`, HEAD
+`cdbb6829b3614c0d6a534b68428300ee2bf0098e`. The separately authorized
+development checkpoint containing this handover preserves the six intended E
+files with message `checkpoint: preserve alias and accessibility fixes`.
+Record its full SHA from Git history and verify it against
+`origin/fix/seo-language-consistency`. Historical uncommitted/no-commit
+statements in E describe validation before this checkpoint authorization.
+The checkpoint authorizes no merge, deployment or production release.
+
+The permanent alias test now isolates each expected empty-404 browser error
+document in a separate page and closes it before continuing. All original
+assertions remain. The **corrected original suite passes 1,080 cases each** in
+Windows Chrome, Windows Edge and actual Debian 12 Chromium. This supersedes
+the historical C/D diagnostic-only pass, without rewriting those reports.
+
+The home hero's SSR opacity override previously stopped matching Framer's
+spaced inline styles during hydration. Reduced-motion configuration retained
+the delayed opacity entrance, temporarily concealing essential content after
+SSR paint. One hero class and one reduced-motion CSS rule keep that content
+visible and untranslated throughout SSR/hydration and CSR first render.
+Normal-motion variants/timing, approved layout, fonts and content are unchanged.
+All three browsers pass **12 SSG motion/no-JavaScript cases and four additional
+CSR motion cases each**, with zero non-fully-opaque reduced-motion H1 frames.
+
+All three TypeScript checks, lint (0 errors/8 existing warnings), **59 Node
+tests per platform**, CSR and repository/root/custom/mock SSG builds pass on
+Windows and Debian. Each platform's **278 generated HTML files** is UTF-8/NUL
+clean; canonical/hreflang/sitemap/static-asset guards pass. All **284 emitted
+JS/CSS/font entries** match across platforms. **64 visual pairs** pass with
+zero geometry differences; two earlier Windows geometry-only failures and
+missing-fixture prerequisite failures are retained and explained in E.
+**360 mocked Contact cases** across the three browsers pass, including retry,
+draft invalidation and history, with zero email requests. Existing wider
+interactions, responsive course layout and actual-font probes pass on all
+three browsers; extra Windows/Linux 222-case hydration sweeps and 12-case
+browser-locale checks pass.
+
+Dependency versions and overrides remain exactly D's. The **18 remaining
+security advisory IDs**, absolute **target-device LCP readiness**, optional
+WASM/libc metadata findings, live-host/SSG/provider readiness and separate
+production approval remain unresolved gates. Next: review E, then perform
+the separately scoped final security and performance reviews. Main, the
+production workflow, prior reports and untracked `tatus` are preserved.
+Only the separately requested development checkpoint commit/push is authorized;
+no merge or deployment is authorized. **Production remains BLOCKED.**
+
+The following phase summaries preserve the historical D/C/B results and limits.
 
 Phase **5C.4-D** applies the narrowly scoped parser correction. See
 [the alternatives, exact lock diff, security comparison and validation](PHASE-5C4-D.md).

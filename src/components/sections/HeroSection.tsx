@@ -145,7 +145,7 @@ const HeroSection = () => {
           variants={containerVariants}
           initial="hidden"
           animate="visible"
-          className="text-center max-w-4xl mx-auto"
+          className="hero-content text-center max-w-4xl mx-auto"
         >
           {/* Greeting */}
           <motion.p
