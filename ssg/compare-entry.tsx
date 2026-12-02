@@ -1,5 +1,5 @@
 // Diagnostic entry only. The production candidate never imports the old renderer.
-import { StaticRouter } from 'react-router-dom/server';
+import { StaticRouter } from 'react-router';
 import CandidateApp from './App';
 import { createPageI18n } from '@/i18n/createPageI18n';
 import { localeBase } from '@/lib/urls';

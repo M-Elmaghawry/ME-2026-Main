@@ -1,6 +1,6 @@
 import { Writable } from 'node:stream';
 import { renderToPipeableStream } from 'react-dom/server';
-import { StaticRouter } from 'react-router-dom/server';
+import { StaticRouter } from 'react-router';
 import PrototypeApp from './App';
 import { createPageI18n } from './i18n';
 import { pages, localeBase, metadata, headHtml, type Bootstrap } from './routes';

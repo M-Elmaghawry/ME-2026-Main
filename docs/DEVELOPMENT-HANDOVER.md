@@ -2,7 +2,113 @@
 
 **PRODUCTION RELEASE STATUS: BLOCKED. Development checkpoint only.**
 
-Updated: 2 December 2026, Asia/Riyadh. Phase 5C.5-A read-only security assessment complete; no dependency or source remediation applied.
+Updated: 2 December 2026, Asia/Riyadh. Phase 5C.5-B0.1 Router 7 migration applied and freshly validated; production remains blocked.
+
+Subsequent checkpoint authorization: the development commit containing this
+handover has message `checkpoint: preserve React Router 7 migration`. It
+preserves the validated eight implementation files and both B0/B0.1 reports.
+Record its full SHA from Git history and verify it against
+`origin/fix/seo-language-consistency`. The uncommitted/no-commit/no-push
+statements below describe the earlier validation phase. Only this separate
+development checkpoint commit/push is authorized; no merge, deployment,
+production approval or security-risk acceptance is granted.
+
+Phase **5C.5-B0.1** applies the reviewed **react-router/react-router-dom
+7.18.7** migration to development. See [the implementation, fresh audits,
+platform/browser results and remaining gates](PHASE-5C5-B0-1-ROUTER-IMPLEMENTATION.md).
+Branch/HEAD remain `fix/seo-language-consistency` /
+`c89e7363acee9983decd5d255b4bbf45520e42a5`; all changes are uncommitted.
+The exact eight-file B0 candidate is verified by hash before promotion and
+again after the actual development strict clean install. Declarative routing,
+React 18.3.1, URL/locale/base strategy, SSR/SSG, Contact lifecycle and approved
+UI/motion are retained. No containment policy or data router is introduced.
+
+Fresh before/after audits remove exactly **GHSA-x8j4-g9rr-8j87**,
+**GHSA-wrjc-x8rr-h8h6**, **GHSA-337j-9hxr-rhxg** and
+**GHSA-7m2v-44vx-v55w**, with zero added IDs. The current baseline is now
+**17 IDs / eight package names**, npm aggregate **1 critical / 4 high /
+3 moderate**. Omit-dev retains **two IDs** in i18next and Zod. Those and all
+15 tooling IDs remain unresolved; audit exit 1 is not a release-security pass.
+
+Fresh B0.1 validation uses **Node 22.23.5/npm 10.9.9** on Windows and actual
+Debian 12 x64/glibc. Strict installs, normal/forced graphs, all three TS
+checks, lint (0 errors/8 existing warnings), **59 Node tests per platform**,
+CSR and repo/root/custom/mock builds pass. The copied code/lock bytes match
+the final applied source; B0 experiment passes are not reused as acceptance.
+All three browsers — Chrome, Edge and Debian Chromium — pass their complete
+**1,080-case alias matrix**, **222-case hydration/navigation sweep**, all
+Contact/motion/font/layout/interactions checks, and **32 visual pairs** each.
+Total: **3,240 aliases, 360 mocked Contact cases with zero email requests,
+96 visual pairs and 258 additional bounded path cases**. All 278 HTML documents
+per copy are integrity-clean; **284/284 JS/CSS/font entries** match across
+Windows and Debian. The 168 normal SSG metadata blocks/document contracts and
+all three sitemap XML files match the approved pre-migration baseline.
+The implementation report records diagnostic-root/summary-helper corrections;
+no original test assertion or threshold changes.
+
+The main JS entry grows about **18.5 KB raw / 6.5 KB gzip** versus the
+approved pre-migration baseline; CSS and fonts remain unchanged. No separate
+LCP measurement is claimed. Existing optional WASM extraneous diagnostics and
+Linux libc metadata/selection findings remain open.
+
+Next: review this uncommitted Router implementation, then continue separately
+scoped tooling and translation/form remediation with cumulative validation.
+Remaining security decisions, target-device LCP, live Pages/SSG/provider
+readiness, historical PoC integrity restrictions and separate production
+approval remain blockers. The B0 report and `tatus` are preserved; main and
+the production workflow are unchanged. No PR, commit, push, merge, deployment
+or security-risk acceptance occurs. **Production remains BLOCKED.**
+
+The B0 and earlier summaries below are historical; their statements that
+Router 6 remains installed describe their own checkpoints, before B0.1.
+
+Phase **5C.5-B0** recommends a coherent **react-router/react-router-dom
+7.18.7** migration. See [the decision, exact disposable changes, security
+comparison, platform coverage and retained failures](PHASE-5C5-B0-ROUTER-DECISION.md).
+The verified development baseline is `fix/seo-language-consistency`, HEAD
+`c89e7363acee9983decd5d255b4bbf45520e42a5`. Only this handover and the new B0
+decision report change in the real checkout; neither experiment is promoted.
+
+Fresh official advisory/registry verification still identifies **7.18.3** as
+the matching-security floor and **7.18.7** as the current compatible 7.x line;
+there is no advertised fixed 6.x release. The migration changes the coherent
+dependency pair, four StaticRouter server imports and two v6 future props,
+retaining declarative routing, React 18, approved URLs/content and SSR/SSG.
+Its fresh audits remove all **four Router IDs**, leaving **17 total / two
+runtime IDs**, with no new IDs. Audit exit 1 remains a residual-security result.
+
+Both independent candidates pass strict fresh Windows and actual Debian 12
+installs with **Node 22.23.5/npm 10.9.9**, normal/forced graph checks, all three
+TS checks, lint (0 errors/8 existing warnings), **59 Node tests per platform**,
+CSR and repo/root/custom/mock SSG builds. Each has **278 integrity-clean HTML
+files** per platform and **284/284 byte-identical Windows/Linux JS/CSS/font
+entries**. Both pass **1,080 alias cases each** in Windows Chrome, Edge and
+Debian Chromium (6,480 total), full Chrome/Linux hydration/navigation, motion,
+layout, fonts, **480 total mocked Contact cases**, and **128 total visual
+pairs**. Edge's other complete suites are not separately repeated. The report
+retains the containment Contact timeout, Linux profile-ownership failures and
+custom diagnostic corrections; no existing assertions are weakened.
+
+Bounded matchPath/matchRoutes probes and browser/programmatic tests support
+the migration's matching fix. A separate 6.30.6 boundary experiment rejects
+overlong/malformed pathnames before app matching while retaining query/hash.
+It leaves all 21 IDs installed and has explicit full-versus-relative policy,
+rejected-page SEO/recovery, hydration and future-entry-point limitations.
+Containment is fallback research, not the selected permanent remedy. The
+migration's main chunk grows about **18.5 KB raw / 6.5 KB gzip**; CSS/fonts are
+unchanged. This is not target-device LCP approval.
+
+Next: separately authorize the narrow eight-file Router implementation and
+durable regression tests, then revalidate the exact applied checkpoint and
+cumulative later batches. The actual development dependencies remain
+**6.30.6 with all 21 findings**. Tooling/i18next/Zod decisions, optional
+WASM/libc disposition, target-device LCP, live Pages/SSG/provider readiness,
+historical PoC restrictions and separate production approval remain open.
+No risk acceptance, main/workflow change, PR, commit, push, merge or deployment
+is performed. **Production remains BLOCKED.**
+
+The Phase A and earlier summaries below retain their historical scope and
+validation results. B0 now supplies the requested Router decision.
 
 Phase **5C.5-A** records the fresh security baseline and proposed remediation
 matrix in [the security audit](PHASE-5C5-A-SECURITY-AUDIT.md). Its assessment

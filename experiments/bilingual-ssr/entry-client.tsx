@@ -9,7 +9,7 @@ async function start() {
   const boot = JSON.parse(document.getElementById('poc-state')!.textContent!) as Bootstrap;
   const instance = await createPageI18n(boot.language);
   hydrateRoot(document.getElementById('root')!,
-    <BrowserRouter basename={localeBase(boot.base, boot.language)} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter basename={localeBase(boot.base, boot.language)}>
       <PrototypeApp boot={boot} i18n={instance} />
     </BrowserRouter>,
     {

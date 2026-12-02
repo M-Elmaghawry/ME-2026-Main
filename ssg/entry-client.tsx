@@ -18,7 +18,7 @@ async function start() {
   if (!boot.fallback404) installLocaleHistory(boot.base, boot.language);
   const i18n = await createPageI18n(boot.language);
   hydrateRoot(document.getElementById('root')!,
-    <BrowserRouter basename={localeBase(boot.base, boot.language)} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter basename={localeBase(boot.base, boot.language)}>
       <CandidateApp boot={boot} i18n={i18n} />
     </BrowserRouter>,
     {
