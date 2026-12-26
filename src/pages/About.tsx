@@ -176,10 +176,12 @@ const About = () => {
 
           <div className="section-container relative z-10">
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
+              initial={reducedMotion ? false : { opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="grid md:grid-cols-2 gap-8 items-center"
+              transition={{ duration: reducedMotion ? 0 : 0.6 }}
+              // The preference is unknown during SSR/hydration; media classes
+              // keep this content visible until the motion hook can take over.
+              className="grid md:grid-cols-2 gap-8 items-center motion-reduce:!opacity-100 motion-reduce:!transform-none"
             >
               {/* Image Column */}
               <div className="relative">
