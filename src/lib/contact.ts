@@ -19,9 +19,9 @@ export function contactSchema(language: Language, serviceIds: string[]) {
   return z.object({
     name: z.string().trim().min(2, message('أدخل اسمًا من حرفين على الأقل.', 'Enter at least 2 characters.'))
       .max(100, message('الحد الأقصى 100 حرف.', 'Use at most 100 characters.')),
-    email: z.string().trim().max(254).email(message('أدخل بريدًا إلكترونيًا صحيحًا.', 'Enter a valid email address.')),
+    email: z.string().trim().max(254, 'String must contain at most 254 character(s)').email(message('أدخل بريدًا إلكترونيًا صحيحًا.', 'Enter a valid email address.')),
     countryCode: z.enum(COUNTRY_CODES),
-    phone: z.string().trim().max(40).transform(normalizePhone)
+    phone: z.string().trim().max(40, 'String must contain at most 40 character(s)').transform(normalizePhone)
       .refine((value) => !value || /^\+?\d{7,15}$/.test(value), message('أدخل رقم هاتف صحيحًا من 7 إلى 15 رقمًا.', 'Enter a valid phone number with 7–15 digits.')),
     company: z.string().trim().max(150, message('الحد الأقصى 150 حرفًا.', 'Use at most 150 characters.')),
     service: z.string().refine((value) => !value || serviceIds.includes(value), message('اختر خدمة من القائمة.', 'Choose a service from the list.')),
